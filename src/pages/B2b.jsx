@@ -4,10 +4,11 @@ import { Link } from "react-router-dom";
 export const B2b = () => {
   return (
     <div>
-      <nav className="flex justify-end gap-5 font-bold font-Montserrat m-5">
+      { /*NavBar*/}
+      <nav className="flex flex-wrap items-center justify-between gap-5 font-bold font-Montserrat m-5">
         <img src="logo.png" alt="" className="mr-auto h-5 w-24" />
 
-        <ul className="flex px-4 gap-5">
+        <ul className="hidden md:flex px-4 gap-5">
           <li>Demos</li>
           <li>Pages</li>
           <li>Support</li>
@@ -19,7 +20,7 @@ export const B2b = () => {
       </nav>
       <br />
       <header>
-        <div className="grid grid-cols-2">
+        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid cols-2">
           <div className="px-5">
             <div className="font-Montserrat font-black text-[48px] leading-tight">
               <h1 className="">Make your business</h1>
@@ -46,7 +47,7 @@ export const B2b = () => {
       </header>
 
       <main>
-        <div className="grid grid-cols-3 py-10">
+        <div className="grid grid-cols-1 md:grid-cols-1 lg:grid-cols-3 py-10">
           <div className="font-Montserrat font-bold px-5 py-10">
             <div className="text-[32px] leading-tight py-3">
               <p className="space-y-0">Experienced experts</p>
@@ -95,7 +96,7 @@ export const B2b = () => {
             <p className="text-[19px]">coding. Build your next landing page.</p>
           </div>
 
-          <div className="grid grid-cols-3 py-24 px-10 font-Montserrat">
+          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 py-24 px-10 font-Montserrat">
             <div>
               <h5 className="font-bold">Digital Marketing</h5>
               <img src="gadgets.svg" alt="" />
@@ -125,7 +126,7 @@ export const B2b = () => {
           </div>
         </div>
 
-        <div className="grid grid-cols-2">
+        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 ">
           <img src="man standing.png" alt="" className="h-92 px-10 py-10" />
           <div className="font-Montserrat ">
             <div className="font-bold text-[36px] my-10">
@@ -138,7 +139,7 @@ export const B2b = () => {
               <p>improving your rental income and making</p>
               <p>sure you stay in high demand.</p>
             </div>
-            <div className="font-bold grid grid-cols-2 py-10 my-10">
+            <div className="font-bold grid grid-cols-1 md:grid-cols-2 lg:grid-cols-2 py-10 my-10">
               <h6>Fully Responsive</h6>
               <h6>Beautiful Layouts</h6>
               <h6>Easy to Edit</h6>
@@ -210,7 +211,7 @@ export const B2b = () => {
       </main>
 
       <footer className="border bg-brainwaveNavy font-Montserrat font-medium text-center py-20 text-white px-5">
-        <div className="grid grid-cols-5">
+        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-5">
           <div>
             <img src="logo.png" alt="" className="bg-white py-1 px-5" />
             <p>
